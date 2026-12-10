@@ -7,7 +7,7 @@ The system is fictional. The discipline is not. Every document names a human own
 Documents:
 1. AI System Inventory
 2. AI Impact Assessment
-3. AI Governance Policy (in progress)
+3. AI Governance Policy
 4. AI Human Oversight Plan (in progress)
 5. AI Incident Register (in progress)
 
