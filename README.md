@@ -1,5 +1,3 @@
-# Ai-governance-docs-portfolio
-AI Governance Documentation Portfolio 
 AI Governance Documentation Portfolio
 
 Five governance documents for TalentFlow, a hypothetical AI recruitment assistant, written to show how the major frameworks map onto ordinary organizational paperwork: NIST AI RMF, ISO/IEC 42001, the EU AI Act, NYC Local Law 144 and GDPR.
