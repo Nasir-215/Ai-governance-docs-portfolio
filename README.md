@@ -8,7 +8,7 @@ Documents:
 1. AI System Inventory
 2. AI Impact Assessment
 3. AI Governance Policy
-4. AI Human Oversight Plan (in progress)
+4. AI Human Oversight Plan
 5. AI Incident Register (in progress)
 
 Nasir Rehman Shaikh
