@@ -9,7 +9,7 @@ Documents:
 2. AI Impact Assessment
 3. AI Governance Policy
 4. AI Human Oversight Plan
-5. AI Incident Register (in progress)
+5. AI Incident Register
 
 Nasir Rehman Shaikh
 Independent advisor, AI governance and human oversight
